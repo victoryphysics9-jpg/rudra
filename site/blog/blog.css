@@ -1,0 +1,626 @@
+
+/* =========================================
+   RUDRA BLOG
+   Clean, responsive editorial layout
+========================================= */
+
+#rudra-blog {
+    --rb-navy: #071a2b;
+    --rb-orange: #ed701e;
+    --rb-text: #172b3e;
+    --rb-muted: #64748b;
+    --rb-border: #e2e8f0;
+
+    background: #ffffff;
+    color: var(--rb-text);
+    font-family: "Rubik", sans-serif;
+    padding: 25px 0 65px;
+}
+
+#rudra-blog *,
+#rudra-blog *::before,
+#rudra-blog *::after {
+    box-sizing: border-box;
+}
+
+#rudra-blog [hidden] {
+    display: none !important;
+}
+
+#rudra-blog .rb-container {
+    width: min(1240px, calc(100% - 48px));
+    margin: 0 auto;
+}
+
+#rudra-blog h1,
+#rudra-blog h2,
+#rudra-blog h3 {
+    font-family: "Rajdhani", sans-serif;
+    font-weight: 700;
+    color: var(--rb-navy);
+}
+
+/* Breadcrumb */
+
+#rudra-blog .rb-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--rb-muted);
+    margin-bottom: 30px;
+}
+
+#rudra-blog .rb-breadcrumb a {
+    color: var(--rb-navy);
+    text-decoration: none;
+}
+
+#rudra-blog .rb-breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+/* Page Heading */
+
+#rudra-blog .rb-heading {
+    margin-bottom: 25px;
+}
+
+#rudra-blog .rb-heading h1 {
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1.15;
+    margin: 0 0 10px;
+}
+
+#rudra-blog .rb-heading p {
+    max-width: 780px;
+    color: var(--rb-muted);
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* Search */
+
+#rudra-blog .rb-search {
+    position: relative;
+    max-width: 100%;
+    margin-bottom: 20px;
+}
+
+#rudra-blog .rb-search i {
+    position: absolute;
+    top: 50%;
+    left: 17px;
+    transform: translateY(-50%);
+    color: var(--rb-muted);
+    font-size: 15px;
+    pointer-events: none;
+}
+
+#rudra-blog .rb-search input {
+    width: 100%;
+    min-height: 52px;
+    padding: 13px 18px 13px 45px;
+
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+
+    font-family: inherit;
+    font-size: 16px;
+    color: var(--rb-navy);
+}
+
+#rudra-blog .rb-search input:focus {
+    outline: 2px solid var(--rb-orange);
+    outline-offset: 2px;
+}
+
+/* Category Filters */
+
+#rudra-blog .rb-filters {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid var(--rb-border);
+}
+
+#rudra-blog .rb-filter {
+    appearance: none;
+    border: 1px solid var(--rb-border);
+    background: #f8fafc;
+    color: #334155;
+
+    border-radius: 5px;
+    padding: 11px 17px;
+    min-height: 44px;
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.5;
+
+    cursor: pointer;
+    white-space: nowrap;
+
+    transition: background-color .18s,
+                color .18s,
+                border-color .18s;
+}
+
+#rudra-blog .rb-filter:hover {
+    border-color: var(--rb-navy);
+}
+
+#rudra-blog .rb-filter.active {
+    background: var(--rb-navy);
+    border-color: var(--rb-navy);
+    color: #ffffff;
+}
+
+/* Articles */
+
+#rudra-blog .rb-articles {
+    padding-top: 30px;
+}
+
+#rudra-blog .rb-section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+#rudra-blog .rb-section-heading h2 {
+    font-size: 30px;
+    margin: 0;
+}
+
+#rudra-blog #rb-result-count {
+    color: var(--rb-muted);
+    font-size: 13px;
+}
+
+#rudra-blog .rb-article-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+/* Article Card */
+
+#rudra-blog .rb-article-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+
+    background: #ffffff;
+    border: 1px solid var(--rb-border);
+    border-radius: 6px;
+    overflow: hidden;
+
+    transition: border-color .2s;
+}
+
+#rudra-blog .rb-article-card:hover {
+    border-color: #94a3b8;
+}
+
+/* Article Image */
+
+#rudra-blog .rb-article-image {
+    display: block;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: #f1f5f9;
+}
+
+#rudra-blog .rb-article-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Article Content */
+
+#rudra-blog .rb-article-copy {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 22px;
+}
+
+#rudra-blog .rb-article-category {
+    align-self: flex-start;
+    background: #fff4eb;
+    color: #93400b;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    padding: 5px 9px;
+    border-radius: 3px;
+    margin-bottom: 12px;
+}
+
+#rudra-blog .rb-article-copy h3 {
+    font-size: 25px;
+    line-height: 1.25;
+    margin: 0 0 12px;
+    overflow-wrap: anywhere;
+}
+
+#rudra-blog .rb-article-copy h3 a {
+    color: var(--rb-navy);
+    text-decoration: none;
+}
+
+#rudra-blog .rb-article-copy h3 a:hover {
+    text-decoration: underline;
+}
+
+#rudra-blog .rb-article-copy p {
+    font-size: 14px;
+    line-height: 1.75;
+    color: var(--rb-muted);
+    margin: 0 0 18px;
+}
+
+#rudra-blog .rb-article-meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    color: var(--rb-muted);
+    font-size: 12px;
+    margin-bottom: 18px;
+}
+
+#rudra-blog .rb-read-more {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    align-self: flex-start;
+
+    margin-top: auto;
+    padding-top: 8px;
+
+    font-size: 14px;
+    font-weight: 600;
+    color: #ad480c;
+    text-decoration: none;
+}
+
+#rudra-blog .rb-read-more:hover {
+    text-decoration: underline;
+}
+
+/* Empty State */
+
+#rudra-blog .rb-empty-state {
+    text-align: center;
+    padding: 55px 20px;
+}
+
+#rudra-blog .rb-empty-state i {
+    font-size: 35px;
+    color: #94a3b8;
+    margin-bottom: 16px;
+}
+
+#rudra-blog .rb-empty-state h3 {
+    font-size: 26px;
+    margin: 0 0 10px;
+}
+
+#rudra-blog .rb-empty-state p {
+    font-size: 14px;
+    color: var(--rb-muted);
+    margin: 0;
+}
+
+/* Accessibility */
+
+#rudra-blog a:focus-visible,
+#rudra-blog button:focus-visible {
+    outline: 3px solid var(--rb-orange);
+    outline-offset: 3px;
+}
+
+/* Tablet */
+
+@media (max-width: 991px) {
+
+    #rudra-blog .rb-article-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width: 575px) {
+
+    #rudra-blog {
+        padding: 20px 0 40px;
+    }
+
+    #rudra-blog .rb-container {
+        width: calc(100% - 32px);
+    }
+
+    #rudra-blog .rb-breadcrumb {
+        font-size: 12px;
+        margin-bottom: 22px;
+    }
+
+    #rudra-blog .rb-heading h1 {
+        font-size: 36px;
+    }
+
+    #rudra-blog .rb-heading p {
+        font-size: 14px;
+    }
+
+    #rudra-blog .rb-filters {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        padding: 4px 4px 14px;
+        gap: 8px;
+    }
+
+    #rudra-blog .rb-filter {
+        flex: 0 0 auto;
+        padding-inline: 13px;
+        font-size: 12px;
+    }
+
+    #rudra-blog .rb-article-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+    }
+
+    #rudra-blog .rb-section-heading h2 {
+        font-size: 26px;
+    }
+
+    #rudra-blog .rb-article-copy {
+        padding: 18px;
+    }
+
+    #rudra-blog .rb-article-copy h3 {
+        font-size: 24px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    #rudra-blog *,
+    #rudra-blog *::before,
+    #rudra-blog *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+
+}
+
+/* =========================================
+   RUDRA TECHNICAL DIAGRAMS
+========================================= */
+
+#rudra-article .rba-diagram {
+    margin: 30px 0;
+    padding: 25px;
+    border: 1px solid #dfe6ed;
+    border-radius: 6px;
+    background: #ffffff;
+}
+
+#rudra-article .rba-diagram h3 {
+    font-size: 26px;
+    text-align: center;
+    margin: 0 0 24px;
+    line-height: 1.3;
+}
+
+#rudra-article .rba-diagram svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+}
+
+#rudra-article .rba-diagram figcaption {
+    margin-top: 25px;
+    padding-top: 14px;
+    border-top: 1px solid #e2e8f0;
+    font-size: 12px;
+    line-height: 1.7;
+    color: #64748b;
+}
+
+/* FLOWCHART */
+
+#rudra-article .rba-flow {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    max-width: 520px;
+    margin: 0 auto !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+#rudra-article .rba-flow > li {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    text-align: center;
+    background: #f5f7fa;
+    color: #071a2b;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    padding: 18px 15px;
+    margin: 0;
+}
+
+#rudra-article .rba-flow > li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -24px;
+
+    width: 11px;
+    height: 11px;
+    border-right: 2px solid #ed701e;
+    border-bottom: 2px solid #ed701e;
+
+    transform: translateX(-50%) rotate(45deg);
+}
+
+#rudra-article .rba-flow strong {
+    font-size: 15px;
+    line-height: 1.5;
+    font-weight: 600;
+    color: inherit;
+}
+
+#rudra-article .rba-flow span {
+    font-size: 12px;
+    line-height: 1.6;
+    color: #475569;
+}
+
+#rudra-article .rba-flow .rba-flow-alert {
+    background: #fff4eb;
+    border-color: #ed701e;
+}
+
+#rudra-article .rba-flow .rba-flow-final {
+    background: #071a2b;
+    border-color: #071a2b;
+    color: #ffffff;
+}
+
+#rudra-article .rba-flow-final span {
+    color: #dbe5ee;
+}
+
+/* CLASSIFICATION TREE */
+
+#rudra-article .rba-tree-root {
+    width: min(100%, 280px);
+    margin: 0 auto 25px;
+    padding: 15px;
+    border-radius: 4px;
+    background: #071a2b;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    text-align: center;
+}
+
+#rudra-article .rba-tree {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    padding-top: 18px;
+}
+
+#rudra-article .rba-tree::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 25%;
+    right: 25%;
+    height: 18px;
+    border-top: 2px solid #ed701e;
+    border-left: 2px solid #ed701e;
+    border-right: 2px solid #ed701e;
+}
+
+#rudra-article .rba-tree-root {
+    position: relative;
+}
+
+#rudra-article .rba-tree-root::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    height: 25px;
+    border-left: 2px solid #ed701e;
+}
+
+#rudra-article .rba-tree-branch {
+    min-width: 0;
+}
+
+#rudra-article .rba-tree-branch h4 {
+    padding: 12px 8px;
+    margin: 0 0 12px;
+    background: #e6edf3;
+    text-align: center;
+    font-size: 19px;
+    border-radius: 4px;
+}
+
+#rudra-article .rba-tree-branch ul {
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+#rudra-article .rba-tree-branch li {
+    padding: 11px 8px;
+    margin: 0 0 7px;
+    text-align: center;
+    font-size: 13px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 3px;
+}
+
+/* RESPONSIVE DIAGRAMS */
+
+@media (max-width: 575px) {
+
+    #rudra-article .rba-diagram {
+        padding: 14px;
+        margin: 24px 0;
+    }
+
+    #rudra-article .rba-diagram h3 {
+        font-size: 23px;
+    }
+
+    #rudra-article .rba-tree {
+        gap: 10px;
+    }
+
+    #rudra-article .rba-tree-branch h4 {
+        font-size: 16px;
+    }
+
+    #rudra-article .rba-tree-branch li {
+        font-size: 12px;
+        padding: 9px 5px;
+    }
+
+    #rudra-article .rba-flow strong {
+        font-size: 14px;
+    }
+}

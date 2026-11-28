@@ -3,3 +3,4 @@ Allow: /
 Disallow: /admin
 Sitemap: https://rudraearthingsystem.com/sitemap.xml
 Sitemap: https://rudraearthingsystem.com/blog-sitemap.xml
+Sitemap: https://rudraearthingsystem.com/image-sitemap.xml

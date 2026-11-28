@@ -1,12 +1,54 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
     <url>
         <loc>https://rudraearthingsystem.com/blog/</loc>
     </url>
-
     <url>
         <loc>https://rudraearthingsystem.com/blog/what-is-earthing/</loc>
     </url>
-
+    <url>
+        <loc>https://rudraearthingsystem.com/blog/chemical-earthing/</loc>
+    </url>
+    <url>
+        <loc>https://rudraearthingsystem.com/blog/copper-bonded-earthing-rod-guide/</loc>
+    </url>
+    <url>
+        <loc>https://rudraearthingsystem.com/blog/gi-vs-copper-bonded-earthing/</loc>
+    </url>
+    <url>
+        <loc>https://rudraearthingsystem.com/blog/earth-resistance/</loc>
+    </url>
+    <url>
+        <loc>https://rudraearthingsystem.com/blog/soil-resistivity/</loc>
+    </url>
+    <url>
+        <loc>https://rudraearthingsystem.com/blog/earth-resistance-testing/</loc>
+    </url>
+    <url>
+        <loc>https://rudraearthingsystem.com/blog/lightning-arrester-working-principle/</loc>
+    </url>
+    <url>
+        <loc>https://rudraearthingsystem.com/blog/ese-vs-conventional-lightning-arrester/</loc>
+    </url>
+    <url>
+        <loc>https://rudraearthingsystem.com/blog/solar-earthing-guide/</loc>
+    </url>
+    <url>
+        <loc>https://rudraearthingsystem.com/blog/earth-backfill-compound-guide/</loc>
+    </url>
+    <url>
+        <loc>https://rudraearthingsystem.com/blog/earth-pit-cover-guide/</loc>
+    </url>
+    <url>
+        <loc>https://rudraearthingsystem.com/blog/lightning-strike-counter-guide/</loc>
+    </url>
+    <url>
+        <loc>https://rudraearthingsystem.com/blog/tn-tt-it-earthing-systems/</loc>
+    </url>
+    <url>
+        <loc>https://rudraearthingsystem.com/blog/earthing-procurement-guide/</loc>
+    </url>
+    <url>
+        <loc>https://rudraearthingsystem.com/blog/exothermic-welding-earthing/</loc>
+    </url>
 </urlset>

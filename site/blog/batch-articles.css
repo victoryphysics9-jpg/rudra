@@ -1,0 +1,12 @@
+/* Additive styles; do not replace article.css. */
+#rudra-article .rbp-diagram {margin:28px 0;padding:20px;border:1px solid #dfe6ed;border-radius:6px;background:#fff;}
+#rudra-article .rbp-diagram svg {display:block;width:100%;height:auto;max-width:100%;}
+#rudra-article .rbp-diagram h3 {text-align:center;margin:0 0 18px;}
+#rudra-article .rbp-diagram figcaption {color:#64748b;font-size:13px;line-height:1.6;margin-top:15px;}
+#rudra-article .rbp-flow {display:flex;flex-direction:column;gap:28px;list-style:none!important;max-width:520px;margin:0 auto!important;padding:0!important;}
+#rudra-article .rbp-flow>li {position:relative;padding:14px;text-align:center;background:#f5f7fa;border:1px solid #cbd5e1;border-radius:5px;color:#071a2b;line-height:1.5;}
+#rudra-article .rbp-flow>li:not(:last-child)::after {content:"";position:absolute;bottom:-21px;left:50%;width:10px;height:10px;border-right:2px solid #ed701e;border-bottom:2px solid #ed701e;transform:translateX(-50%) rotate(45deg);}
+#rudra-article .rbp-flow>li:last-child {background:#071a2b;color:#fff;border-color:#071a2b;}
+#rudra-article .rbp-flow strong {color:inherit;font-size:15px;}
+#rudra-article .rbp-related-articles ul {padding-left:1.25rem;}
+@media(max-width:575px){#rudra-article .rbp-diagram {padding:12px;}#rudra-article .rbp-flow strong{font-size:14px;}}

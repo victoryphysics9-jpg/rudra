@@ -7692,3 +7692,101 @@ header.main-header .navbar-toggle{
         transition: none !important;
     }
 }
+
+
+/* ==================================================
+   RUDRA — SQUARE PRODUCT IMAGE SYSTEM
+   All product images: 1200 x 1200
+   ================================================== */
+
+/* Homepage product cards */
+#rudra-products #rudra-product-grid .rudra-product-image,
+
+/* Products catalogue */
+#rudra-catalogue .pc-product-image,
+
+/* Individual product pages */
+#rudra-product .rp-product-image,
+
+/* Related product cards */
+#rudra-product .rp-related-image {
+    position: relative;
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    aspect-ratio: 1 / 1;
+    padding: 0 !important;
+    overflow: hidden;
+    box-sizing: border-box;
+    background: #f5f7fa !important;
+}
+
+/* Product image rendering */
+#rudra-products #rudra-product-grid .rudra-product-image img,
+#rudra-catalogue .pc-product-image img,
+#rudra-product .rp-product-image img,
+#rudra-product .rp-related-image img {
+    display: block;
+    width: 100% !important;
+    height: auto !important;
+    max-width: 100% !important;
+    max-height: none !important;
+    aspect-ratio: 1 / 1;
+    object-fit: contain !important;
+    object-position: center;
+    margin: 0 !important;
+    padding: 0 !important;
+    filter: none !important;
+    transform: none !important;
+}
+
+/* XTRA featured product */
+#rudra-products .rudra-product-feature.rudra-xtra-feature
+.rudra-feature-image {
+    min-width: 0;
+    min-height: 0 !important;
+    padding: 24px !important;
+    display: grid;
+    place-items: center;
+}
+
+#rudra-products .rudra-product-feature.rudra-xtra-feature
+.rudra-feature-image img {
+    width: 100% !important;
+    height: auto !important;
+    max-width: 540px !important;
+    max-height: none !important;
+    aspect-ratio: 1 / 1;
+    object-fit: contain !important;
+    filter: none !important;
+    animation: none !important;
+    transform: none !important;
+    border-radius: 6px;
+}
+
+/* Remove old decorative overlays */
+#rudra-products .rudra-product-image::before,
+#rudra-products .rudra-product-image::after,
+#rudra-product .rp-product-image::before,
+#rudra-product .rp-product-image::after,
+#rudra-product .rp-related-image::before,
+#rudra-product .rp-related-image::after {
+    content: none !important;
+}
+
+/* Remove numbering over the new branded artwork */
+#rudra-products .rudra-product-index,
+#rudra-catalogue .pc-image-number,
+#rudra-product .rp-image-label {
+    display: none !important;
+}
+
+/* Mobile */
+@media (max-width: 575px) {
+    #rudra-products .rudra-product-feature.rudra-xtra-feature
+    .rudra-feature-image {
+        padding: 12px !important;
+    }
+}

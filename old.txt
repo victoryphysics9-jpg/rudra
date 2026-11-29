@@ -1,0 +1,2301 @@
+<!DOCTYPE html>
+
+<html lang="en-IN">
+<head>
+<meta charset="utf-8"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta name="description" content="Rudra Earthing System, Lucknow, India. Explore copper bonded earthing rods, GI and copper earthing electrodes, ESE lightning arresters and solar earthing kits.">
+<meta name="author" content="Rudra Earthing System">
+<title>Rudra Earthing System | Earthing &amp; Lightning Protection Products</title>
+<link href="/assets/icon.svg" rel="icon" type="image/svg+xml"/>
+<link href="https://fonts.googleapis.com/" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+
+
+
+
+
+
+
+
+
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&amp;family=Rubik:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet"/><link href="/assets/reference/bootstrap.css" rel="stylesheet"/><link href="/assets/reference/theme.css" rel="stylesheet"/><link href="/assets/reference/motion.css" rel="stylesheet"/><link href="https://rudraearthingsystem.com/" rel="canonical"/>
+
+<!-- Search and social metadata -->
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#071a2b">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_IN">
+<meta property="og:site_name" content="Rudra Earthing System">
+<meta property="og:title" content="Earthing &amp; Lightning Protection | Rudra Earthing System">
+<meta property="og:description" content="Explore Rudra Earthing System’ earthing electrodes, copper bonded rods, ESE lightning arresters, solar earthing kits and grounding accessories in India.">
+<meta property="og:url" content="https://rudraearthingsystem.com/">
+<meta property="og:image" content="https://rudraearthingsystem.com/assets/social.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rudra Earthing System – earthing and lightning protection">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Earthing &amp; Lightning Protection | Rudra Earthing System">
+<meta name="twitter:description" content="Explore Rudra Earthing System’ earthing electrodes, copper bonded rods, ESE lightning arresters, solar earthing kits and grounding accessories in India.">
+<meta name="twitter:image" content="https://rudraearthingsystem.com/assets/social.webp">
+<meta name="twitter:image:alt" content="Rudra Earthing System – earthing and lightning protection">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://rudraearthingsystem.com/#organization",
+      "name": "Rudra Earthing System",
+      "url": "https://rudraearthingsystem.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://rudraearthingsystem.com/assets/logo-for-light-bg.webp"
+      },
+      "email": "Rudraearthingsystem@gmail.com",
+      "telephone": [
+        "+91 7355667609",
+        "+91 8286825295"
+      ],
+      "sameAs": [
+        "https://www.instagram.com/rudra_earthing_system/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://rudraearthingsystem.com/#website",
+      "url": "https://rudraearthingsystem.com/",
+      "name": "Rudra Earthing System",
+      "inLanguage": "en-IN",
+      "publisher": {
+        "@id": "https://rudraearthingsystem.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://rudraearthingsystem.com/#webpage",
+      "url": "https://rudraearthingsystem.com/",
+      "name": "Earthing & Lightning Protection | Rudra Earthing System",
+      "description": "Explore Rudra Earthing System’ earthing electrodes, copper bonded rods, ESE lightning arresters, solar earthing kits and grounding accessories in India.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://rudraearthingsystem.com/#website"
+      },
+      "about": {
+        "@id": "https://rudraearthingsystem.com/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://rudraearthingsystem.com/#product-list"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://rudraearthingsystem.com/#product-list",
+      "name": "Rudra product range",
+      "numberOfItems": 15,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ESE Lightning Arrester",
+          "url": "https://rudraearthingsystem.com/products/ese-lightning-arrester/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Conventional Lightning Arrester",
+          "url": "https://rudraearthingsystem.com/products/conventional-lightning-arrester/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "GI Earthing Electrode",
+          "url": "https://rudraearthingsystem.com/products/gi-earthing-electrode/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "GI Earthing Electrode with Copper Terminal",
+          "url": "https://rudraearthingsystem.com/products/gi-earthing-electrode-with-copper-terminal/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Copper Bonded Earthing Electrode",
+          "url": "https://rudraearthingsystem.com/products/copper-bonded-earthing-electrode/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Copper Bonded Earthing Rod",
+          "url": "https://rudraearthingsystem.com/products/copper-bonded-earthing-rod/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "4G Copper Bonded Earthing Rod",
+          "url": "https://rudraearthingsystem.com/products/4g-copper-bonded-earthing-rod/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "Lightning Strike Counter",
+          "url": "https://rudraearthingsystem.com/products/lightning-strike-counter/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "Pure Copper Earthing Electrode",
+          "url": "https://rudraearthingsystem.com/products/pure-copper-earthing-electrode/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "name": "Solar Earthing Kit",
+          "url": "https://rudraearthingsystem.com/products/solar-earthing-kit/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "name": "Earth Backfill Compound",
+          "url": "https://rudraearthingsystem.com/products/earth-backfill-compound/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "name": "Earth Pit Cover",
+          "url": "https://rudraearthingsystem.com/products/earth-pit-cover/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "name": "Exothermic Welding Kit",
+          "url": "https://rudraearthingsystem.com/products/exothermic-welding-kit/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "name": "XTRA Advance ESE Lightning Arrester",
+          "url": "https://rudraearthingsystem.com/products/xtra-advance-ese-lightning-arrester/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "name": "Earthing & Lightning Accessories",
+          "url": "https://rudraearthingsystem.com/products/earthing-lightning-accessories/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+
+
+<style id="rudra-xtra-homepage-styles">
+
+/* FEATURED PRODUCT LAYOUT */
+
+#rudra-products .rudra-xtra-feature {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    background: #071a2b;
+    min-height: 560px;
+    isolation: isolate;
+}
+
+/* FEATURED PRODUCT CONTENT */
+
+#rudra-products .rudra-xtra-feature .rudra-feature-content {
+    min-width: 0;
+    padding: clamp(24px, 4vw, 52px);
+    align-self: center;
+}
+
+#rudra-products .rudra-xtra-feature h3 {
+    color: #fff;
+    font-size: clamp(30px, 3.7vw, 49px);
+    line-height: 1.12;
+    overflow-wrap: break-word;
+}
+
+#rudra-products .rudra-xtra-feature .rudra-feature-content p {
+    color: #cbd5e1;
+}
+
+#rudra-products .rudra-xtra-kicker {
+    display: block;
+    color: #a6b9cd;
+    font-size: 11px;
+    letter-spacing: 1.6px;
+    margin: 20px 0 10px;
+}
+
+/* PRODUCT HIGHLIGHTS */
+
+#rudra-products .rudra-xtra-highlights {
+    list-style: none;
+    margin: 24px 0;
+    padding: 0;
+    display: grid;
+    gap: 10px;
+    color: #e1ebf4;
+    font-size: 14px;
+}
+
+#rudra-products .rudra-xtra-highlights li {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+}
+
+#rudra-products .rudra-xtra-highlights li::before {
+    content: "";
+    display: inline-block;
+    flex: 0 0 7px;
+    height: 7px;
+    background: #ed701e;
+    transform: rotate(45deg);
+}
+
+/* FEATURED PRODUCT BUTTONS */
+
+#rudra-products .rudra-xtra-feature .rudra-feature-actions {
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+/* CLEAN PRODUCT BACKGROUND */
+
+#rudra-products .rudra-xtra-feature .rudra-feature-image {
+    min-width: 0;
+    min-height: 560px;
+    padding: 30px 20px;
+    display: grid;
+    place-items: center;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    box-sizing: border-box;
+    background: linear-gradient(145deg, #071a2b, #102d48);
+}
+
+/* REMOVE EXTERNAL THEME DECORATIONS */
+
+#rudra-products .rudra-xtra-feature .rudra-feature-image::before,
+#rudra-products .rudra-xtra-feature .rudra-feature-image::after {
+    content: none !important;
+    display: none !important;
+}
+
+/* FEATURED PRODUCT IMAGE */
+
+#rudra-products .rudra-xtra-feature .rudra-feature-image img {
+    position: relative;
+    z-index: 3;
+    display: block;
+    width: auto !important;
+    height: 490px !important;
+    max-width: 100% !important;
+    max-height: none !important;
+    object-fit: contain !important;
+    transform: none;
+    filter: drop-shadow(0 16px 20px rgba(0, 0, 0, .38));
+    animation: rudraXtraHomepageFloat 5s ease-in-out 1;
+}
+
+/* PRODUCT FLOATING ANIMATION */
+
+@keyframes rudraXtraHomepageFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+/* EXISTING PRODUCT GRID STYLES */
+
+#rudra-products .rudra-product-image {
+    height: 260px;
+    padding: 16px;
+    box-sizing: border-box;
+}
+
+#rudra-products .rudra-product-image img {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+}
+
+#rudra-products .rudra-products-bottom {
+    flex-wrap: wrap;
+}
+
+#rudra-product-grid {
+    scroll-margin-top: 110px;
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 991px) {
+
+    #rudra-products .rudra-xtra-feature {
+        grid-template-columns: minmax(0, 1fr);
+        min-height: 0;
+    }
+
+    #rudra-products .rudra-xtra-feature .rudra-feature-image {
+        min-height: 460px;
+    }
+
+    #rudra-products .rudra-xtra-feature .rudra-feature-image img {
+        height: 400px !important;
+    }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 575px) {
+
+    #rudra-products .rudra-xtra-feature .rudra-feature-content {
+        padding: 28px 22px;
+    }
+
+    #rudra-products .rudra-xtra-feature .rudra-feature-image {
+        min-height: 390px;
+        padding: 25px 15px;
+    }
+
+    #rudra-products .rudra-xtra-feature .rudra-feature-image img {
+        height: 330px !important;
+    }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #rudra-products .rudra-xtra-feature .rudra-feature-image img {
+        animation: none !important;
+        transition: none !important;
+        transform: none;
+    }
+}
+
+</style>
+<style>
+#rudra-cert-marquee {
+    width: 100%;
+    background: #fff;
+    padding: 25px 0;
+    overflow: hidden;
+    border-top: 1px solid #eee;
+}
+
+#rudra-cert-marquee h2 {
+    font-family: 'Rajdhani', sans-serif;
+    text-align: center;
+    color: #071a2b;
+    font-size: clamp(26px, 3vw, 38px);
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0 0 20px;
+}
+
+#rudra-cert-marquee h2::after {
+    content: "";
+    display: block;
+    width: 55px;
+    height: 3px;
+    background: #ed701e;
+    margin: 12px auto 0;
+}
+
+#rudra-cert-marquee .cert-track {
+    display: flex;
+    width: max-content;
+    animation: rudraLogoScroll 18s linear infinite !important;
+}
+
+#rudra-cert-marquee .cert-group {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: space-around;
+    width: max(100vw, 600px);
+    box-sizing: border-box;
+    gap: 30px;
+    padding: 15px 20px;
+}
+
+#rudra-cert-marquee img {
+    width: 140px !important;
+    height: 100px !important;
+    max-width: none !important;
+    object-fit: contain !important;
+    flex-shrink: 0;
+    display: block;
+}
+
+@keyframes rudraLogoScroll {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 767px) {
+    #rudra-cert-marquee {
+        padding: 20px 0;
+    }
+
+    #rudra-cert-marquee h2 {
+        font-size: 26px;
+    }
+
+    #rudra-cert-marquee .cert-group {
+        width: max(100vw, 480px);
+        gap: 20px;
+    }
+
+    #rudra-cert-marquee img {
+        width: 90px !important;
+        height: 75px !important;
+    }
+
+    #rudra-cert-marquee .cert-track {
+        animation-duration: 12s !important;
+    }
+}
+
+
+
+#rudra-product-grid .rudra-product-card {
+    cursor: pointer;
+}
+
+#rudra-product-grid .rudra-product-card:focus-within {
+    outline: 2px solid #ed701e;
+    outline-offset: 4px;
+}
+
+
+</style>
+
+
+<style>
+/* RUDRA PRODUCT DISPLAY IMPROVEMENT */
+
+#rudra-products {
+    background: #eef2f6;
+}
+
+/* RESPONSIVE GRID */
+
+#rudra-product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* PREMIUM PRODUCT BACKGROUND */
+
+#rudra-products .rudra-product-image {
+    position: relative;
+    isolation: isolate;
+    height: 350px;
+    padding: 25px;
+
+    background: radial-gradient(
+        ellipse at center,
+        #ffffff 0%,
+        #e4ebf2 55%,
+        #ccd8e4 100%
+    );
+}
+
+
+/* PRODUCT IMAGE CLARITY */
+
+#rudra-products .rudra-product-image img {
+    position: relative;
+    z-index: 1;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+    filter: drop-shadow(
+        5px 8px 6px rgba(7, 26, 43, .18)
+    );
+}
+
+/* TABLET */
+
+@media (max-width: 991px) {
+    #rudra-product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    #rudra-products .rudra-product-image {
+        height: 320px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 575px) {
+    #rudra-product-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    #rudra-products .rudra-product-image {
+        height: 310px;
+        padding: 20px;
+    }
+}
+</style>
+
+
+
+<style id="rudra-nested-nav-styles">
+/* Only the new product/catalogue dropdowns use these rules. */
+@media (min-width:992px) {
+    #menu > li[data-rn-dropdown] > ul,
+    #menu #rudra-desktop-products .rn-category > ul {
+        visibility:hidden; opacity:0; pointer-events:none;
+        transform:none; padding:5px 0; transition:none;
+    }
+    #menu > li[data-rn-dropdown].rn-open > ul,
+    #menu #rudra-desktop-products .rn-category.rn-open > ul {
+        visibility:visible; opacity:1; pointer-events:auto;
+    }
+    #menu #rudra-desktop-products > ul {width:245px; z-index:20;}
+    #menu #rudra-desktop-catalogue > ul {left:auto; right:0; z-index:20;}
+    #menu #rudra-desktop-products .rn-category > a {
+        display:flex; align-items:center; justify-content:space-between; gap:8px;
+    }
+    #menu #rudra-desktop-products .rn-category > a::after {
+        content:""; flex:0 0 7px; width:7px; height:7px;
+        border-right:1.8px solid currentColor; border-bottom:1.8px solid currentColor;
+        transform:rotate(-45deg); margin:0 2px 0 auto;
+    }
+    #menu #rudra-desktop-products .rn-category.rn-open > a {
+        background:rgba(255,255,255,.14); color:#fff;
+    }
+    #menu #rudra-desktop-products .rn-product-flyout {
+        left:100%; top:0; width:300px; max-height:var(--rn-flyout-height,360px);
+        overflow-y:auto; overscroll-behavior:contain;
+        box-shadow:5px 8px 24px rgba(7,26,43,.15);
+        border-left:1px solid rgba(255,255,255,.22);
+    }
+    #menu #rudra-desktop-products.rn-flip .rn-product-flyout {left:auto; right:100%;}
+    #menu #rudra-desktop-products.rn-flip .rn-category > a::after {transform:rotate(135deg);}
+    #menu #rudra-desktop-products .rn-product-flyout a {white-space:normal; overflow-wrap:anywhere;}
+}
+/* Keep the existing desktop layout; make room for the added Catalogue item. */
+@media (min-width:992px) and (max-width:1199px) {
+    header.main-header .main-menu .nav-menu-wrapper > #menu > li > a {font-size:14px; padding:15px 8px!important; white-space:nowrap;}
+    header.main-header .main-menu .nav-menu-wrapper {margin:0 6px;}
+}
+@media (max-width:991px) {
+    header.main-header .responsive-menu.is-open .mobile-menu-inner {
+        max-height:var(--rn-mobile-height,65vh); overflow-y:auto; overscroll-behavior:contain;
+    }
+    #rudra-mobile-products .rn-category-button {
+        display:flex; align-items:center; justify-content:space-between; gap:12px;
+        width:100%; min-height:44px; padding:10px 20px 10px 34px;
+        border:0; background:transparent; color:#fff; text-align:left;
+        font:inherit; font-size:15px; line-height:1.4; cursor:pointer;
+    }
+    #rudra-mobile-products .rn-category-button[aria-expanded="true"] {background:rgba(255,255,255,.12);}
+    #rudra-mobile-products .rn-mobile-category > ul {display:none;}
+    #rudra-mobile-products .rn-mobile-category.rn-expanded > ul {display:block; background:rgba(0,0,0,.12);}
+    #rudra-mobile-products .rn-mobile-category > ul a {padding:10px 20px 10px 48px!important; min-height:44px; line-height:1.4;}
+    header.main-header .responsive-menu .rn-chevron {
+        display:inline-block; flex:0 0 8px; width:8px; height:8px;
+        border-right:2px solid currentColor; border-bottom:2px solid currentColor;
+        transform:rotate(45deg); margin:0 10px 4px 4px;
+    }
+    header.main-header .responsive-menu [aria-expanded="true"] > .rn-chevron {transform:rotate(225deg); margin-bottom:-4px;}
+}
+#rudra-header-mount [data-rn-trigger]:focus-visible,
+#rudra-header-mount [data-rn-category-trigger]:focus-visible,
+#rudra-header-mount .rn-category-button:focus-visible {outline:2px solid currentColor; outline-offset:-3px;}
+</style>
+<style id="rudra-home-accessibility">
+/* Accessible labels retain the original section-heading typography. */
+.section-title .rudra-section-kicker {
+    font-family: var(--default-font); position:relative; display:inline-block;
+    font-size:16px; font-weight:600; line-height:1.4em; letter-spacing:.1em;
+    text-transform:uppercase; color:#a43d0d; margin:0 0 10px;
+}
+.section-title.dark-section .rudra-section-kicker { color:var(--white-color); }
+.years-experience-box .rudra-experience-year {
+    font-family:var(--accent-font); font-weight:700; line-height:1.2;
+    font-size:42px; margin:0 0 5px; color:var(--accent-secondary-color);
+    transition:all .4s ease-in-out;
+}
+.years-experience-box:hover .rudra-experience-year {color:var(--white-color);}
+@media(max-width:991px){.years-experience-box .rudra-experience-year{font-size:34px;}}
+@media(max-width:767px){.years-experience-box .rudra-experience-year{font-size:26px;}}
+#rudra-footer .rudra-footer-heading {
+    color:#fff;font-size:18px;font-weight:700;margin:5px 0 23px;position:relative;padding-bottom:12px;
+}
+#rudra-footer .rudra-footer-heading::after {
+    content:"";position:absolute;left:0;bottom:0;width:34px;height:2px;background:var(--rudra-orange);
+}
+/* Skip navigation, visible focus and sticky-header clearance. */
+.rudra-skip-link {position:fixed;top:8px;left:8px;z-index:2147483647;
+    padding:14px 18px;background:#071a2b;color:#fff;border:2px solid #fff;
+    transform:translateY(-150%);border-radius:4px;line-height:1.4;}
+.rudra-skip-link:focus {transform:none;color:#fff;}
+#main-content {scroll-margin-top:110px;}
+#main-content:focus {outline:none;}
+a[href],button {scroll-margin-top:120px;}
+a[href]:focus-visible,button:focus-visible {
+    outline:2px solid #071a2b!important;outline-offset:3px;
+    box-shadow:0 0 0 5px #fff!important;
+}
+.btn-default:focus-visible {outline-offset:-5px;box-shadow:inset 0 0 0 3px #fff!important;}
+header.main-header .header-sticky.active.hide:focus-within {transform:none;}
+.rudra-motion .wow:focus-within {opacity:1!important;transform:none!important;transition-delay:0s;}
+.section-title h1,.section-title h2 {cursor:auto;}
+
+/* Preserve existing CSS-controlled photo proportions when intrinsic sizes are supplied. */
+.hero-image img,.about-us-images img,.about-video-image figure img,.why-choose-image img,
+.icon-box img,#rudra-footer .rudra-footer__logo img {height:auto;}
+/* Avoid visibility transitions delaying keyboard focus on open menu links. */
+header.main-header .main-menu ul ul li.nav-item > a {transition-property:color,background-color,padding;}
+.years-experience-box {animation-iteration-count:1;}
+@media(prefers-reduced-motion:reduce){.years-experience-box{animation:none!important;}}
+/* Contrast repairs, retaining the existing orange/red palette. */
+body {--text-color:#595959;}
+.section-title:not(.dark-section) h2 span {background-image:linear-gradient(90deg,#b52523,#a94409,#b52523);}
+.service-item:before {background:linear-gradient(180deg,#b52523,#a94409);}
+.service-item .service-readmore-btn a {color:#a43d0d;}
+.service-item.active .service-readmore-btn a,.service-item:hover .service-readmore-btn a {color:#fff;}
+#rudra-products .rudra-products-heading h2 strong {color:#b52523;}
+.btn-default:not(.btn-highlighted) {background-image:linear-gradient(90deg,#b52523,#a94409,#b52523);color:#fff;}
+.btn-default:not(.btn-highlighted):hover,.btn-default:not(.btn-highlighted):focus-visible {color:#fff;}
+header.main-header .main-menu ul ul,
+header.main-header .mobile-menu-inner {background:linear-gradient(90deg,#ab3b0c,#a23210);}
+header.main-header .main-menu ul li a:hover,header.main-header .main-menu ul li a:focus {color:#a43d0d;}
+header.main-header .main-menu ul ul li a:hover,header.main-header .main-menu ul ul li a:focus {color:#fff;}
+#rudra-products .rudra-section-label,#rudra-products .rudra-product-info > span,
+#rudra-products .rudra-product-info a:hover {color:#b52523;}
+#rudra-products .rudra-product-btn {background:#b52523;}
+#rudra-products .rudra-product-btn:hover {background:#ffb425;color:#111827;}
+#rudra-products .rudra-product-info a {min-height:24px;}
+
+/* Pause certification marquee on hover or keyboard focus */
+
+#rudra-cert-marquee:hover .cert-track,
+#rudra-cert-marquee:focus-within .cert-track {
+    animation-play-state: paused !important;
+}
+</style>
+<link rel="stylesheet" href="/assets/loader.css">
+<script src="/assets/loader.js"></script>
+</head>
+<body>
+
+<div id="home">
+<div id="rudra-header-mount">
+<header class="main-header">
+<!-- ================= TOPBAR ================= -->
+<div class="topbar">
+<div class="container">
+<div class="row align-items-center">
+<div class="col-md-9">
+<div class="topbar-contact-info">
+<ul>
+<li>
+<a href="tel:+917355667609">
+<i class="fa-solid fa-phone" aria-hidden="true"></i>
+                                    +91 7355667609
+                                </a>
+</li>
+<li>
+<a href="tel:+918286825295">
+<i class="fa-solid fa-phone" aria-hidden="true"></i>
+                                    +91 82868 25295
+                                </a>
+</li>
+<li>
+<a href="mailto:Rudraearthingsystem@gmail.com">
+<i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                                    Rudraearthingsystem@gmail.com
+                                </a>
+</li>
+</ul>
+</div>
+</div>
+<div class="col-md-3">
+<div class="topbar-social-links">
+<ul>
+<li>
+<a href="https://wa.me/917355667609"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Chat with Rudra on WhatsApp (opens in a new tab)"
+   title="Chat on WhatsApp">
+
+    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+
+</a>
+</li>
+<li>
+<a aria-label="Instagram" href="https://www.instagram.com/rudra_earthing_system/">
+<i class="fa-brands fa-instagram" aria-hidden="true"></i>
+</a>
+</li>
+<li>
+<a aria-label="Facebook" href="https://www.facebook.com/share/1cXKNMwEED/">
+<i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- ================= MAIN HEADER ================= -->
+<div class="header-sticky">
+<nav class="navbar navbar-expand-lg" aria-label="Primary navigation">
+<div class="container">
+<!-- LOGO -->
+<a aria-label="Rudra Earthing System home" class="navbar-brand" href="/">
+<img alt="Rudra Earthing System" src="/assets/logo-for-light-bg.webp" width="450" height="127" />
+</a>
+<!-- ================= DESKTOP MENU ================= -->
+<div class="collapse navbar-collapse main-menu">
+<div class="nav-menu-wrapper">
+<ul class="navbar-nav mr-auto" id="menu">
+<li class="nav-item">
+<a class="nav-link" href="/#home" aria-current="page">
+                                    Home
+                                </a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="/about/">
+                                    About Us
+                                </a>
+</li>
+<!-- PRODUCTS -->
+<li class="nav-item submenu" id="rudra-desktop-products" data-rn-dropdown>
+<a class="nav-link" href="/products/" aria-expanded="false" aria-controls="rn-desktop-categories" data-rn-trigger>Products</a>
+<ul id="rn-desktop-categories">
+<li class="nav-item"><a class="nav-link" href="/products/">View All Products</a></li>
+<li class="nav-item submenu rn-category" data-rn-category>
+<a class="nav-link" href="/products/" aria-expanded="false" aria-controls="rn-desktop-cat-0" data-rn-category-trigger>Earthing Electrodes</a>
+<ul id="rn-desktop-cat-0" class="rn-product-flyout">
+<li class="nav-item"><a class="nav-link" href="/products/gi-earthing-electrode/">GI Earthing Electrode</a></li>
+<li class="nav-item"><a class="nav-link" href="/products/gi-earthing-electrode-with-copper-terminal/">GI Earthing Electrode with Copper Terminal</a></li>
+<li class="nav-item"><a class="nav-link" href="/products/copper-bonded-earthing-electrode/">Copper Bonded Earthing Electrode</a></li>
+<li class="nav-item"><a class="nav-link" href="/products/pure-copper-earthing-electrode/">Pure Copper Earthing Electrode</a></li>
+</ul>
+</li>
+<li class="nav-item submenu rn-category" data-rn-category>
+<a class="nav-link" href="/products/" aria-expanded="false" aria-controls="rn-desktop-cat-1" data-rn-category-trigger>Earthing Rods</a>
+<ul id="rn-desktop-cat-1" class="rn-product-flyout">
+<li class="nav-item"><a class="nav-link" href="/products/copper-bonded-earthing-rod/">Copper Bonded Earthing Rod</a></li>
+<li class="nav-item"><a class="nav-link" href="/products/4g-copper-bonded-earthing-rod/">4G Copper Bonded Earthing Rod</a></li>
+</ul>
+</li>
+<li class="nav-item submenu rn-category" data-rn-category>
+<a class="nav-link" href="/products/" aria-expanded="false" aria-controls="rn-desktop-cat-2" data-rn-category-trigger>Lightning Protection</a>
+<ul id="rn-desktop-cat-2" class="rn-product-flyout">
+<li class="nav-item"><a class="nav-link" href="/products/ese-lightning-arrester/">ESE Lightning Arrester</a></li>
+<li class="nav-item"><a class="nav-link" href="/products/conventional-lightning-arrester/">Conventional Lightning Arrester</a></li>
+<li class="nav-item"><a class="nav-link" href="/products/lightning-strike-counter/">Lightning Strike Counter</a></li>
+<li class="nav-item"><a class="nav-link" href="/products/xtra-advance-ese-lightning-arrester/">XTRA Advance ESE Lightning Arrester</a></li>
+</ul>
+</li>
+<li class="nav-item submenu rn-category" data-rn-category>
+<a class="nav-link" href="/products/" aria-expanded="false" aria-controls="rn-desktop-cat-3" data-rn-category-trigger>Solar Earthing</a>
+<ul id="rn-desktop-cat-3" class="rn-product-flyout">
+<li class="nav-item"><a class="nav-link" href="/products/solar-earthing-kit/">Solar Earthing Kit</a></li>
+</ul>
+</li>
+<li class="nav-item submenu rn-category" data-rn-category>
+<a class="nav-link" href="/products/" aria-expanded="false" aria-controls="rn-desktop-cat-4" data-rn-category-trigger>Earthing Accessories</a>
+<ul id="rn-desktop-cat-4" class="rn-product-flyout">
+<li class="nav-item"><a class="nav-link" href="/products/earth-backfill-compound/">Earth Backfill Compound</a></li>
+<li class="nav-item"><a class="nav-link" href="/products/earth-pit-cover/">Earth Pit Cover</a></li>
+<li class="nav-item"><a class="nav-link" href="/products/exothermic-welding-kit/">Exothermic Welding Kit</a></li>
+<li class="nav-item"><a class="nav-link" href="/products/earthing-lightning-accessories/">Earthing &amp; Lightning Accessories</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<!-- SOLUTIONS -->
+<li class="nav-item submenu" id="rudra-desktop-solutions" data-rn-dropdown>
+<a class="nav-link" href="/solutions/" aria-expanded="false" aria-controls="rn-desktop-solutions-list" data-rn-trigger>
+                                    Solutions
+                                </a>
+<ul id="rn-desktop-solutions-list">
+<li class="nav-item"><a class="nav-link" href="/solutions/">View All Solutions</a></li>
+<li class="nav-item">
+<a class="nav-link" href="/solutions/">
+                                            Industrial Infrastructure
+                                        </a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="/solutions/">
+                                            Commercial Buildings
+                                        </a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="/solutions/">
+                                            Solar Projects
+                                        </a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="/solutions/">
+                                            Power &amp; Substations
+                                        </a>
+</li>
+</ul>
+</li>
+<!-- INDUSTRIES -->
+<li class="nav-item">
+    <a class="nav-link" href="/industries/">Industries</a>
+</li>
+
+<!-- RESOURCES -->
+<li class="nav-item submenu" id="rudra-desktop-catalogue" data-rn-dropdown>
+
+    <a class="nav-link"
+       href="/resources/"
+       aria-expanded="false"
+       aria-controls="rn-desktop-catalogue-list"
+       data-rn-trigger>
+        Resources
+    </a>
+
+    <ul id="rn-desktop-catalogue-list">
+
+        <li class="nav-item">
+            <a class="nav-link" href="/resources/">
+                Resource Centre
+            </a>
+        </li>
+
+        <li class="nav-item">
+            <a class="nav-link" href="/resources/#resource-library">
+                Technical Library
+            </a>
+        </li>
+
+        <li class="nav-item">
+    <a class="nav-link" href="/blog/">
+        Blogs &amp; Insights
+    </a>
+</li>
+        <li class="nav-item">
+            <a class="nav-link"
+               href="/downloads/rudra-catalogue.pdf"
+               target="_blank"
+               rel="noopener noreferrer">
+                View Catalogue
+            </a>
+        </li>
+
+        <li class="nav-item">
+            <a class="nav-link"
+               href="/downloads/rudra-catalogue.pdf"
+               download>
+                Download Catalogue
+            </a>
+        </li>
+
+        <li class="nav-item">
+            <a class="nav-link" href="/resources/#technical-assistance">
+                Request Documents
+            </a>
+        </li>
+
+    </ul>
+
+</li>
+<li class="nav-item">
+<a class="nav-link" href="/contact/">
+                                    Contact Us
+                                </a>
+</li>
+</ul>
+</div>
+<!-- QUOTE -->
+<div class="header-btn">
+<a class="btn-default" href="/request-quote/">
+                            Request a Quote
+                        </a>
+</div>
+</div>
+<!-- ================= MOBILE BUTTON ================= -->
+<div class="navbar-toggle">
+<button aria-expanded="false" aria-label="Open navigation" aria-controls="rudra-mobile-navigation" class="mobile-menu-toggle" type="button">
+<span></span>
+<span></span>
+<span></span>
+</button>
+</div>
+</div>
+</nav>
+<!-- ================= MOBILE MENU ================= -->
+<div id="rudra-mobile-navigation" role="navigation" aria-label="Mobile navigation" aria-hidden="true" inert class="responsive-menu">
+<div class="mobile-menu-inner">
+<ul class="mobile-nav-list">
+<!-- HOME -->
+<li>
+<a href="/#home" aria-current="page">
+<span>Home</span>
+</a>
+</li>
+<!-- ABOUT -->
+<li>
+<a href="/about/">
+<span>About Us</span>
+</a>
+</li>
+<!-- PRODUCTS -->
+<li class="mobile-dropdown" id="rudra-mobile-products">
+<a aria-expanded="false" class="mobile-dropdown-toggle" href="/products/" aria-controls="rn-mobile-categories">
+<span>Products</span><span class="rn-chevron" aria-hidden="true"></span>
+</a>
+<ul id="rn-mobile-categories">
+<li><a href="/products/">View All Products</a></li>
+<li class="rn-mobile-category">
+<button type="button" class="rn-category-button" aria-expanded="false" aria-controls="rn-mobile-cat-0"><span>Earthing Electrodes</span><span class="rn-chevron" aria-hidden="true"></span></button>
+<ul id="rn-mobile-cat-0">
+<li><a href="/products/gi-earthing-electrode/">GI Earthing Electrode</a></li>
+<li><a href="/products/gi-earthing-electrode-with-copper-terminal/">GI Earthing Electrode with Copper Terminal</a></li>
+<li><a href="/products/copper-bonded-earthing-electrode/">Copper Bonded Earthing Electrode</a></li>
+<li><a href="/products/pure-copper-earthing-electrode/">Pure Copper Earthing Electrode</a></li>
+</ul>
+</li>
+<li class="rn-mobile-category">
+<button type="button" class="rn-category-button" aria-expanded="false" aria-controls="rn-mobile-cat-1"><span>Earthing Rods</span><span class="rn-chevron" aria-hidden="true"></span></button>
+<ul id="rn-mobile-cat-1">
+<li><a href="/products/copper-bonded-earthing-rod/">Copper Bonded Earthing Rod</a></li>
+<li><a href="/products/4g-copper-bonded-earthing-rod/">4G Copper Bonded Earthing Rod</a></li>
+</ul>
+</li>
+<li class="rn-mobile-category">
+<button type="button" class="rn-category-button" aria-expanded="false" aria-controls="rn-mobile-cat-2"><span>Lightning Protection</span><span class="rn-chevron" aria-hidden="true"></span></button>
+<ul id="rn-mobile-cat-2">
+<li><a href="/products/ese-lightning-arrester/">ESE Lightning Arrester</a></li>
+<li><a href="/products/conventional-lightning-arrester/">Conventional Lightning Arrester</a></li>
+<li><a href="/products/lightning-strike-counter/">Lightning Strike Counter</a></li>
+<li><a href="/products/xtra-advance-ese-lightning-arrester/">XTRA Advance ESE Lightning Arrester</a></li>
+</ul>
+</li>
+<li class="rn-mobile-category">
+<button type="button" class="rn-category-button" aria-expanded="false" aria-controls="rn-mobile-cat-3"><span>Solar Earthing</span><span class="rn-chevron" aria-hidden="true"></span></button>
+<ul id="rn-mobile-cat-3">
+<li><a href="/products/solar-earthing-kit/">Solar Earthing Kit</a></li>
+</ul>
+</li>
+<li class="rn-mobile-category">
+<button type="button" class="rn-category-button" aria-expanded="false" aria-controls="rn-mobile-cat-4"><span>Earthing Accessories</span><span class="rn-chevron" aria-hidden="true"></span></button>
+<ul id="rn-mobile-cat-4">
+<li><a href="/products/earth-backfill-compound/">Earth Backfill Compound</a></li>
+<li><a href="/products/earth-pit-cover/">Earth Pit Cover</a></li>
+<li><a href="/products/exothermic-welding-kit/">Exothermic Welding Kit</a></li>
+<li><a href="/products/earthing-lightning-accessories/">Earthing &amp; Lightning Accessories</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<!-- SOLUTIONS -->
+<li class="mobile-dropdown">
+<a aria-expanded="false" class="mobile-dropdown-toggle" href="/solutions/" aria-controls="rn-mobile-solutions-list">
+<span>Solutions</span>
+<span class="rn-chevron" aria-hidden="true"></span>
+</a>
+<ul id="rn-mobile-solutions-list">
+<li><a href="/solutions/">View All Solutions</a></li>
+<li>
+<a href="/solutions/#industrial-infrastructure">
+                                    Industrial Infrastructure
+                                </a>
+</li>
+<li>
+<a href="/solutions/#commercial-buildings">
+                                    Commercial Buildings
+                                </a>
+</li>
+<li>
+<a href="/solutions/#solar-projects">
+                                    Solar Projects
+                                </a>
+</li>
+<li>
+<a href="/solutions/#power-substations">
+                                    Power &amp; Substations
+                                </a>
+</li>
+</ul>
+</li>
+<!-- CATALOGUE -->
+<!-- INDUSTRIES -->
+<li>
+    <a href="/industries/">
+        <span>Industries</span>
+    </a>
+</li>
+
+<!-- RESOURCES -->
+<li class="mobile-dropdown" id="rudra-mobile-catalogue">
+
+    <a aria-expanded="false"
+       class="mobile-dropdown-toggle"
+       href="/resources/"
+       aria-controls="rn-mobile-catalogue-list">
+
+        <span>Resources</span>
+        <span class="rn-chevron" aria-hidden="true"></span>
+
+    </a>
+
+    <ul id="rn-mobile-catalogue-list">
+
+        <li>
+            <a href="/resources/">Resource Centre</a>
+        </li>
+
+        <li>
+            <a href="/resources/#resource-library">
+                Technical Library
+            </a>
+        </li>
+
+        <li>
+    <a href="/blog/">Blogs &amp; Insights</a>
+</li>
+        <li>
+            <a href="/downloads/rudra-catalogue.pdf"
+               target="_blank"
+               rel="noopener noreferrer">
+                View Catalogue
+            </a>
+        </li>
+
+        <li>
+            <a href="/downloads/rudra-catalogue.pdf" download>
+                Download Catalogue
+            </a>
+        </li>
+
+        <li>
+            <a href="/resources/#technical-assistance">
+                Request Documents
+            </a>
+        </li>
+
+    </ul>
+
+</li>
+<!-- CONTACT -->
+<li>
+<a href="/contact/">
+<span>Contact Us</span>
+</a>
+</li>
+<!-- QUOTE -->
+<li>
+<a href="/request-quote/">
+<span>Request a Quote</span>
+</a>
+</li>
+</ul>
+</div>
+</div>
+</div>
+
+
+
+<script id="rudra-nested-nav-script">
+(function(){
+    const header = document.querySelector('#rudra-header-mount .main-header');
+    if (!header) return;
+    const desktop = Array.from(header.querySelectorAll('[data-rn-dropdown]'));
+    const mobile = header.querySelector('#rudra-mobile-products');
+    const mobileMenu = header.querySelector('.responsive-menu');
+    const mobileToggle = header.querySelector('.mobile-menu-toggle');
+    const hover = window.matchMedia('(hover:hover) and (pointer:fine)');
+    const cats = Array.from(header.querySelectorAll('[data-rn-category]'));
+    // Treat enhanced disclosure links as buttons, supporting both Enter and Space.
+    header.querySelectorAll('[data-rn-trigger],[data-rn-category-trigger],.mobile-dropdown-toggle').forEach(trigger=>{
+        trigger.setAttribute('role','button');
+        trigger.addEventListener('keydown',e=>{
+            if(e.key===' '){e.preventDefault();trigger.click();}
+        });
+    });
+    let pinned = null;
+    function setCategory(item, open){
+        item.classList.toggle('rn-open',open);
+        item.querySelector('[data-rn-category-trigger]').setAttribute('aria-expanded',String(open));
+        if(open){
+            const panel=item.querySelector('.rn-product-flyout');
+            const rect=item.getBoundingClientRect();
+            panel.style.setProperty('--rn-flyout-height',Math.max(90,window.innerHeight-rect.top-12)+'px');
+        }
+    }
+    function closeRoot(root){
+        root.classList.remove('rn-open');
+        root.querySelector('[data-rn-trigger]').setAttribute('aria-expanded','false');
+        root.querySelectorAll('[data-rn-category]').forEach(item=>setCategory(item,false));
+        if(pinned===root) pinned=null;
+    }
+    function openRoot(root){
+        desktop.forEach(other=>{if(other!==root)closeRoot(other);});
+        root.classList.add('rn-open');
+        root.querySelector('[data-rn-trigger]').setAttribute('aria-expanded','true');
+        if(root.id==='rudra-desktop-products'){
+            const rect=root.querySelector('#rn-desktop-categories').getBoundingClientRect();
+            root.classList.toggle('rn-flip',rect.right+300>window.innerWidth-12);
+        }
+    }
+    desktop.forEach(root=>{
+        const trigger=root.querySelector('[data-rn-trigger]');
+        root.addEventListener('mouseenter',()=>{if(hover.matches)openRoot(root);});
+        root.addEventListener('mouseleave',()=>{if(hover.matches&&pinned!==root&&!root.contains(document.activeElement))closeRoot(root);});
+        trigger.addEventListener('click',e=>{
+            e.preventDefault();
+            if(pinned===root){closeRoot(root);return;}
+            openRoot(root); pinned=root;
+        });
+        root.addEventListener('focusout',e=>{if(!root.contains(e.relatedTarget)&&!root.matches(':hover'))closeRoot(root);});
+    });
+    cats.forEach(item=>{
+        const trigger=item.querySelector('[data-rn-category-trigger]');
+        function show(){cats.forEach(other=>setCategory(other,other===item));}
+        item.addEventListener('mouseenter',()=>{if(hover.matches)show();});
+        trigger.addEventListener('click',e=>{e.preventDefault();if(e.detail===0&&item.classList.contains('rn-open'))setCategory(item,false);else show();});
+    });
+    document.addEventListener('click',e=>desktop.forEach(root=>{if(!root.contains(e.target))closeRoot(root);}));
+    header.addEventListener('keydown',e=>{
+        if(e.key!=='Escape')return;
+        const root=desktop.find(item=>item.classList.contains('rn-open'));
+        const category=cats.find(item=>item.classList.contains('rn-open')&&item.contains(document.activeElement));
+        if(category){setCategory(category,false);category.querySelector('[data-rn-category-trigger]').focus();e.preventDefault();return;}
+        if(root){closeRoot(root);root.querySelector('[data-rn-trigger]').focus();e.preventDefault();return;}
+        if(mobileMenu.classList.contains('is-open')){mobileToggle.click();mobileToggle.focus();e.preventDefault();}
+    });
+    if(mobile){
+        const buttons=Array.from(mobile.querySelectorAll('.rn-category-button'));
+        function reset(){buttons.forEach(b=>{b.setAttribute('aria-expanded','false');b.closest('li').classList.remove('rn-expanded');});}
+        buttons.forEach(button=>button.addEventListener('click',()=>{
+            const wasOpen=button.getAttribute('aria-expanded')==='true';reset();
+            if(!wasOpen){button.setAttribute('aria-expanded','true');button.closest('li').classList.add('rn-expanded');}
+        }));
+        // Existing header.js still manages main mobile dropdowns and sticky behavior.
+        new MutationObserver(()=>{if(!mobile.classList.contains('open'))reset();}).observe(mobile,{attributes:true,attributeFilter:['class']});
+    }
+    function updateMobileHeight(){
+        const isOpen=mobileMenu.classList.contains('is-open');
+        mobileMenu.inert=!isOpen;
+        mobileToggle.setAttribute('aria-label',isOpen?'Close navigation':'Open navigation');
+        if(isOpen){
+            mobileMenu.style.setProperty('--rn-mobile-height',Math.max(100,window.innerHeight-Math.max(0,mobileMenu.getBoundingClientRect().top)-8)+'px');
+        }
+    }
+    new MutationObserver(updateMobileHeight).observe(mobileMenu,{attributes:true,attributeFilter:['class']});
+    updateMobileHeight();
+    window.addEventListener('resize',()=>{desktop.forEach(closeRoot);updateMobileHeight();});
+})();
+</script>
+</header>
+</div>
+</div>
+
+<main id="main-content" tabindex="-1">
+<div class="hero hero-video">
+<div class="hero-bg-video"><figure>
+<img alt="" fetchpriority="high" src="/images/hero.webp" width="378" height="285" />
+</figure></div>
+<div class="container">
+<div class="row align-items-center">
+<div class="col-lg-7">
+<div class="hero-content">
+<div class="section-title dark-section">
+<p class="rudra-section-kicker wow fadeInUp">Earthing &amp; Lightning Protection</p>
+<h1 class="wow fadeInUp" data-cursor="-opaque" data-wow-delay="0.2s">
+    Earthing Systems &amp;
+    <span>Lightning Protection Solutions</span>
+</h1>
+<p class="wow fadeInUp" data-wow-delay="0.4s">
+    Rudra Earthing System offers copper bonded earthing rods,
+    GI and copper earthing electrodes, chemical earthing products,
+    ESE lightning arresters and solar earthing kits for industrial,
+    commercial and electrical infrastructure across India.
+</p>
+</div>
+<div class="hero-btn wow fadeInUp" data-wow-delay="0.6s"><a class="btn-default" href="/request-quote/">Request a Quote</a></div>
+</div>
+</div>
+<div class="col-lg-5">
+<div class="hero-image">
+<figure>
+<img alt="Worker installing an earthing electrode at an infrastructure site" fetchpriority="auto" src="/images/engineer.webp" width="300" height="377" />
+</figure>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="about-us" id="about">
+<div class="container">
+<div class="row align-items-center">
+<div class="col-lg-6">
+<div class="about-us-images">
+<div class="about-img-1">
+<figure class="image-anime top-right-tringle-2">
+<img alt="Industrial building with Rudra Earthing System signage" decoding="async" loading="lazy" src="/images/about.webp" width="761" height="320" />
+</figure>
+</div>
+<div class="about-img-2">
+<figure class="image-anime"><img alt="Solar panel installation" decoding="async" loading="lazy" src="/images/about-2.webp" width="378" height="279" /></figure>
+</div>
+<div class="years-experience-box">
+<p class="rudra-experience-year">2017</p>
+<p>Manufacturing experience since</p>
+</div>
+</div>
+</div>
+<div class="col-lg-6">
+<div class="about-us-content">
+<div class="section-title">
+<p class="rudra-section-kicker wow fadeInUp">About us</p>
+<h2 class="wow fadeInUp" data-cursor="-opaque" data-wow-delay="0.2s">Dedication to delivering best <span> Earthing System solutions</span></h2>
+<p class="wow fadeInUp" data-wow-delay="0.4s">We provide earthing and lightning protection solutions for homes, businesses and infrastructure. Our expert team is ready to provide top-tier earthing and lightning solutions tailored to your needs.</p>
+</div>
+<div class="about-body-list wow fadeInUp" data-wow-delay="0.6s">
+<div class="about-body-item">
+<div class="icon-box"><img alt="" decoding="async" src="/images/icon-00.svg"/></div>
+<div class="about-body-item-content">
+<h3>Fast reliable services</h3>
+</div>
+</div>
+<div class="about-body-item">
+<div class="icon-box"><img alt="" decoding="async" src="/images/icon-01.svg"/></div>
+<div class="about-body-item-content">
+<h3>Certified expert &amp; team</h3>
+</div>
+</div>
+</div>
+<div class="about-us-footer wow fadeInUp" data-wow-delay="0.8s">
+<div class="about-list-btn">
+<div class="about-us-list">
+<ul>
+<li>We offer compatible solutions.</li>
+<li>We offer quality-focused products for a safer future.</li>
+<li>We offer earthing and lightning protection solutions across India.</li>
+</ul>
+</div>
+<div class="about-btn"><a class="btn-default" href="/about/">More about us</a></div>
+</div>
+<div class="about-video-image">
+<figure class="image-anime"><img alt="" decoding="async" loading="lazy" src="/images/about.webp" width="761" height="320" /></figure>
+<div class="video-play-button"><a aria-label="Explore installation solutions" href="/solutions/" title="Explore installation solutions"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="our-services parallaxie" id="products">
+<div class="container">
+<div class="row section-row">
+<div class="col-lg-12">
+<div class="section-title section-title-center dark-section">
+<p class="rudra-section-kicker wow fadeInUp">Our services</p>
+<h2 class="wow fadeInUp" data-cursor="-opaque" data-wow-delay="0.2s">Explore Our Comprehensive Range of <span>Earthing &amp; Lightning Protection</span></h2>
+</div>
+</div>
+</div>
+<div class="row service-list">
+<div class="col-lg-4 col-md-6">
+<div class="service-item-box wow fadeInUp">
+<div class="service-item active top-right-tringle-2">
+<div class="icon-box"><img alt="" decoding="async" src="/images/earthing-service.webp" width="96" height="96" /></div>
+<div class="service-item-content">
+<h3><a href="/products/">Earthing Systems</a></h3>
+<p>Reliable earthing solutions designed to provide effective grounding and protect people, electrical equipment and infrastructure.</p>
+</div>
+<div class="service-readmore-btn"><a class="readmore-btn" href="/products/">
+    Explore Earthing Systems
+</a></div>
+</div>
+</div>
+</div>
+<div class="col-lg-4 col-md-6">
+<div class="service-item-box wow fadeInUp" data-wow-delay="0.2s">
+<div class="service-item top-right-tringle-2">
+<div class="icon-box"><img alt="" decoding="async" src="/images/icon-03.svg"/></div>
+<div class="service-item-content">
+<h3><a href="/products/">Lightning Protection</a></h3>
+<p>Advanced lightning protection solutions designed to help
+                    safeguard buildings, electrical installations and
+                    sensitive infrastructure from lightning-related risks.</p>
+</div>
+<div class="service-readmore-btn"><a class="readmore-btn" href="/products/">
+    Explore Lightning Protection
+</a></div>
+</div>
+</div>
+</div>
+<div class="col-lg-4 col-md-6">
+<div class="service-item-box wow fadeInUp" data-wow-delay="0.6s">
+<div class="service-item top-right-tringle-2">
+<div class="icon-box"><img alt="" decoding="async" src="/images/icon-04.svg"/></div>
+<div class="service-item-content">
+<h3><a href="/products/">Chemical Earthing</a></h3>
+<p>High-performance chemical earthing solutions developed
+                    for stable grounding performance and dependable electrical
+                    safety across demanding applications.</p>
+</div>
+<div class="service-readmore-btn"><a class="readmore-btn" href="/products/">
+    Explore Chemical Earthing
+</a></div>
+</div>
+</div>
+</div>
+<div class="col-lg-4 col-md-6">
+<div class="service-item-box wow fadeInUp" data-wow-delay="0.8s">
+<div class="service-item top-right-tringle-2">
+<div class="icon-box"><img alt="" decoding="async" src="/images/icon-05.svg"/></div>
+<div class="service-item-content">
+<h3><a href="/products/">Copper Earthing</a></h3>
+<p>Copper earthing products designed for effective grounding and electrical infrastructure protection.</p>
+</div>
+<div class="service-readmore-btn"><a class="readmore-btn" href="/products/">
+    Explore Copper Earthing
+</a></div>
+</div>
+</div>
+</div>
+<div class="col-lg-4 col-md-6">
+<div class="service-item-box wow fadeInUp" data-wow-delay="0.8s">
+<div class="service-item top-right-tringle-2">
+<div class="icon-box"><img alt="" decoding="async" src="/images/icon-06.svg"/></div>
+<div class="service-item-content">
+<h3><a href="/products/">Earth Pit Solutions</a></h3>
+<p>Engineered earth pit solutions designed for dependable
+                    grounding, efficient fault-current dissipation and
+                    long-term electrical protection.</p>
+</div>
+<div class="service-readmore-btn"><a class="readmore-btn" href="/products/">
+    Explore Earth Pit Solutions
+</a></div>
+</div>
+</div>
+</div>
+<div class="col-lg-12">
+<div class="section-footer-text wow fadeInUp" data-wow-delay="1.2s">
+<p>Need Reliable Earthing System Installation? <a href="/contact/">Contact Us Today!</a></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<section class="rudra-products-section" id="rudra-products">
+<div class="container">
+<div class="rudra-products-heading">
+<div class="rudra-section-label">
+<span></span>
+                OUR PRODUCTS
+                <span></span>
+</div>
+<h2>
+                Engineered for <strong>Grounding.</strong><br/>
+                Built for <strong>Protection.</strong>
+</h2>
+<p>
+                Explore Rudra Earthing System' range of earthing,
+                grounding and lightning protection products engineered
+                for dependable electrical safety.
+            </p>
+</div>
+<!-- Featured Product -->
+<div class="rudra-product-feature rudra-xtra-feature">
+  <div class="rudra-feature-content">
+    <span class="rudra-product-tag">FEATURED PRODUCT</span>
+    <span class="rudra-xtra-kicker">XTRA SERIES / LIGHTNING PROTECTION</span>
+    <h3>XTRA Advance<br>ESE Lightning Arrester</h3>
+    <p>Advanced Early Streamer Emission (ESE) lightning protection solution for buildings, industrial facilities and critical infrastructure.</p>
+    <ul class="rudra-xtra-highlights">
+      <li>Early Streamer Emission technology</li>
+      <li>Lightning protection applications</li>
+      <li>Industrial and commercial infrastructure</li>
+    </ul>
+    <div class="rudra-feature-actions">
+      <a class="rudra-product-btn" href="/request-quote/">Request a Quote <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      <a class="rudra-text-btn" href="#rudra-product-grid">Explore All Products</a>
+    </div>
+  </div>
+  <div class="rudra-feature-image">
+    <img src="/assets/ese.webp" alt="Rudra XTRA Advance ESE Lightning Arrester" width="1200" height="1200" loading="lazy" decoding="async">
+  </div>
+</div>
+<!-- Product Grid -->
+<div class="rudra-product-grid" id="rudra-product-grid">
+
+<article class="rudra-product-card" id="product-ese-lightning-arrester">
+<div class="rudra-product-image">
+<span class="rudra-product-index">01</span>
+<img alt="ESE Lightning Arrester" decoding="async" loading="lazy" src="/assets/ese-lightning-arrester.webp" width="1200" height="1200" />
+</div>
+<div class="rudra-product-info">
+<span>LIGHTNING ARRESTER</span>
+<h3>ESE Lightning Arrester</h3>
+<a href="/products/ese-lightning-arrester/" aria-label="View Product: ESE Lightning Arrester">
+                        View Product
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+</a>
+</div>
+</article>
+<article class="rudra-product-card" id="product-conventional-lightning-arrester">
+<div class="rudra-product-image">
+<span class="rudra-product-index">02</span>
+<img alt="Conventional Lightning Arrester" decoding="async" loading="lazy" src="/assets/conventional-lightning-arrester.webp" width="1200" height="1200" />
+</div>
+<div class="rudra-product-info">
+<span>LIGHTNING ARRESTER</span>
+<h3>Conventional Lightning Arrester</h3>
+<a href="/products/conventional-lightning-arrester/" aria-label="View Product: Conventional Lightning Arrester">
+                        View Product
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+</a>
+</div>
+</article>
+<article class="rudra-product-card" id="product-gi-earthing-electrode">
+<div class="rudra-product-image">
+<span class="rudra-product-index">03</span>
+<img alt="GI Earthing Electrode" decoding="async" loading="lazy" src="/assets/gi-earthing-electrode.webp" width="1200" height="1200" />
+</div>
+<div class="rudra-product-info">
+<span>EARTHING</span>
+<h3>GI Earthing Electrode</h3>
+<a href="/products/gi-earthing-electrode/" aria-label="View Product: GI Earthing Electrode">
+                        View Product
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+</a>
+</div>
+</article>
+<article class="rudra-product-card" id="product-gi-earthing-electrode-with-copper-terminal">
+<div class="rudra-product-image">
+<span class="rudra-product-index">04</span>
+<img alt="GI Earthing Electrode with Copper Terminal" decoding="async" loading="lazy" src="/assets/gi-earthing-electrode-with-copper-terminal.webp" width="1200" height="1200" />
+</div>
+<div class="rudra-product-info">
+<span>EARTHING</span>
+<h3>GI Earthing Electrode with Copper Terminal</h3>
+<a href="/products/gi-earthing-electrode-with-copper-terminal/" aria-label="View Product: GI Earthing Electrode with Copper Terminal">
+                        View Product
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+</a>
+</div>
+</article>
+<article class="rudra-product-card" id="product-copper-bonded-earthing-electrode">
+<div class="rudra-product-image">
+<span class="rudra-product-index">05</span>
+<img alt="Copper Bonded Earthing Electrode" decoding="async" loading="lazy" src="/assets/copper-bonded-earthing-electrode.webp" width="1200" height="1200" />
+</div>
+<div class="rudra-product-info">
+<span>COPPER BONDED</span>
+<h3>Copper Bonded Earthing Electrode</h3>
+<a href="/products/copper-bonded-earthing-electrode/" aria-label="View Product: Copper Bonded Earthing Electrode">
+                        View Product
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+</a>
+</div>
+</article>
+<article class="rudra-product-card" id="product-copper-bonded-earthing-rod">
+<div class="rudra-product-image">
+<span class="rudra-product-index">06</span>
+<img alt="Copper Bonded Earthing Rod" decoding="async" loading="lazy" src="/assets/copper-bonded-earthing-rod.webp" width="1200" height="1200" />
+</div>
+<div class="rudra-product-info">
+<span>COPPER BONDED</span>
+<h3>Copper Bonded Earthing Rod</h3>
+<a href="/products/copper-bonded-earthing-rod/" aria-label="View Product: Copper Bonded Earthing Rod">
+                        View Product
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+</a>
+</div>
+</article>
+<article class="rudra-product-card" id="product-4g-copper-bonded-earthing-rod">
+<div class="rudra-product-image">
+<span class="rudra-product-index">07</span>
+<img alt="4G Copper Bonded Earthing Rod" decoding="async" loading="lazy" src="/assets/4g-copper-bonded-earthing-rod.webp" width="1200" height="1200" />
+</div>
+<div class="rudra-product-info">
+<span>4G EARTHING</span>
+<h3>4G Copper Bonded Earthing Rod</h3>
+<a href="/products/4g-copper-bonded-earthing-rod/" aria-label="View Product: 4G Copper Bonded Earthing Rod">
+                        View Product
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+</a>
+</div>
+</article>
+<article class="rudra-product-card" id="product-lightning-strike-counter">
+<div class="rudra-product-image">
+<span class="rudra-product-index">08</span>
+<img alt="Lightning Strike Counter" decoding="async" loading="lazy" src="/assets/lightning-strike-counter.webp" width="1200" height="1200" />
+</div>
+<div class="rudra-product-info">
+<span>LIGHTNING PROTECTION</span>
+<h3>Lightning Strike Counter</h3>
+<a href="/products/lightning-strike-counter/" aria-label="View Product: Lightning Strike Counter">
+                        View Product
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+</a>
+</div>
+</article>
+<article class="rudra-product-card" id="product-pure-copper-earthing-electrode">
+<div class="rudra-product-image">
+<span class="rudra-product-index">09</span>
+<img alt="Illustrative earthing electrode image" decoding="async" loading="lazy" src="/assets/pure-copper-earthing-electrode.webp" width="1200" height="1200" />
+</div>
+<div class="rudra-product-info">
+<span>PURE COPPER</span>
+<h3>Pure Copper Earthing Electrode</h3>
+<a href="/products/pure-copper-earthing-electrode/" aria-label="View Product: Pure Copper Earthing Electrode">
+                        View Product
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+</a>
+</div>
+</article>
+<article class="rudra-product-card" id="product-solar-earthing-kit">
+<div class="rudra-product-image">
+<span class="rudra-product-index">10</span>
+<img alt="Solar Earthing Kit" decoding="async" loading="lazy" src="/assets/solar-earthing-kit.webp" width="1200" height="1200" />
+</div>
+<div class="rudra-product-info">
+<span>SOLAR</span>
+<h3>Solar Earthing Kit</h3>
+<a href="/products/solar-earthing-kit/" aria-label="View Product: Solar Earthing Kit">
+                        View Product
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+</a>
+</div>
+</article>
+<article class="rudra-product-card" id="product-earth-backfill-compound">
+<div class="rudra-product-image">
+<span class="rudra-product-index">11</span>
+<img alt="Earth Backfill Compound" decoding="async" loading="lazy" src="/assets/earth-backfill-compound.webp" width="1200" height="1200" />
+</div>
+<div class="rudra-product-info">
+<span>EARTHING ACCESSORY</span>
+<h3>Earth Backfill Compound</h3>
+<a href="/products/earth-backfill-compound/" aria-label="View Product: Earth Backfill Compound">
+                        View Product
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+</a>
+</div>
+</article>
+<article class="rudra-product-card" id="product-earth-pit-cover">
+<div class="rudra-product-image">
+<span class="rudra-product-index">12</span>
+<img alt="Earth Pit Cover" decoding="async" loading="lazy" src="/assets/earth-pit-cover.webp" width="1200" height="1200" />
+</div>
+<div class="rudra-product-info">
+<span>EARTHING ACCESSORY</span>
+<h3>Earth Pit Cover</h3>
+<a href="/products/earth-pit-cover/" aria-label="View Product: Earth Pit Cover">
+                        View Product
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+</a>
+</div>
+</article>
+<article class="rudra-product-card" id="product-exothermic-welding-kit">
+<div class="rudra-product-image">
+<span class="rudra-product-index">13</span>
+<img alt="Exothermic Welding Kit" decoding="async" loading="lazy" src="/assets/exothermic-welding-kit.webp" width="1200" height="1200" />
+</div>
+<div class="rudra-product-info">
+<span>CONNECTION SYSTEM</span>
+<h3>Exothermic Welding Kit</h3>
+<a href="/products/exothermic-welding-kit/" aria-label="View Product: Exothermic Welding Kit">
+                        View Product
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+</a>
+</div>
+</article>
+
+<article class="rudra-product-card"
+         id="product-xtra-advance-ese-lightning-arrester">
+
+    <div class="rudra-product-image">
+
+        <span class="rudra-product-index">14</span>
+
+        <img src="/assets/ese.webp"
+             alt="XTRA Advance ESE Lightning Arrester"
+             loading="lazy"
+             decoding="async" width="1200" height="1200">
+
+    </div>
+
+    <div class="rudra-product-info">
+
+        <span>ADVANCED LIGHTNING PROTECTION</span>
+
+        <h3>XTRA Advance ESE Lightning Arrester</h3>
+
+        <a href="/products/xtra-advance-ese-lightning-arrester/" aria-label="View Product: XTRA Advance ESE Lightning Arrester">
+            View Product
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </a>
+
+    </div>
+
+</article>
+
+<article class="rudra-product-card"
+         id="product-earthing-lightning-accessories">
+
+    <div class="rudra-product-image">
+
+        <span class="rudra-product-index">15</span>
+
+        <img src="/assets/earthing-lightning-accessories.webp"
+             alt="Earthing &amp; Lightning Accessories"
+             loading="lazy"
+             decoding="async" width="1200" height="1200">
+
+    </div>
+
+    <div class="rudra-product-info">
+
+        <span>ACCESSORIES</span>
+
+        <h3>Earthing &amp; Lightning Accessories</h3>
+
+        <a href="/products/earthing-lightning-accessories/" aria-label="View Product: Earthing &amp; Lightning Accessories">
+            View Product
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </a>
+
+    </div>
+
+</article>
+</div>
+</div>
+</section>
+<div class="why-choose-us" id="why-rudra">
+<div class="container">
+<div class="row section-row align-items-center">
+<div class="col-lg-6">
+<div class="section-title">
+<p class="rudra-section-kicker wow fadeInUp">Why choose us</p>
+<h2 class="wow fadeInUp" data-cursor="-opaque" data-wow-delay="0.2s">We're the trusted choice for <span>earthing and lightning solutions</span></h2>
+</div>
+</div>
+<div class="col-lg-6">
+<div class="section-title-content wow fadeInUp" data-wow-delay="0.4s">
+<p>When it comes to earthing and lightning protection, choosing the right partner is critical. We are committed to delivering reliable, customized solutions that meet your needs.</p>
+</div>
+</div>
+</div>
+<div class="row align-items-center">
+<div class="col-lg-6">
+<div class="why-choose-image">
+<img alt="Worker installing an earthing electrode beside industrial pipelines" decoding="async" src="/images/engineer-w1.webp" width="794" height="475" loading="lazy">
+</div>
+</div>
+<div class="col-lg-6">
+<div class="why-choose-content">
+<div class="why-choose-list">
+<div class="why-choose-list-item wow fadeInUp">
+<div class="icon-box"><img alt="" decoding="async" src="/images/certified-experts.webp" width="96" height="96" loading="lazy"></div>
+<div class="why-choose-item-content">
+<h3>Certified experts</h3>
+<p>Our team brings experience in earthing system installation and maintenance.</p>
+</div>
+</div>
+<div class="why-choose-list-item wow fadeInUp" data-wow-delay="0.2s">
+<div class="icon-box"><img alt="" decoding="async" src="/images/custom-solutions.webp" width="96" height="96" loading="lazy"></div>
+<div class="why-choose-item-content">
+<h3>Customized solutions</h3>
+<p>We understand that every property has unique Earthing safety requirements. That's why we design and install systems tailored to your specific needs.</p>
+</div>
+</div>
+<div class="why-choose-list-item wow fadeInUp" data-wow-delay="0.4s">
+<div class="icon-box"><img alt="" decoding="async" src="/images/icon-09.svg"/></div>
+<div class="why-choose-item-content">
+<h3>24/7 emergency support</h3>
+<p>Emergencies can happen anytime. Our dedicated team is available around the clock to provide swift assistance and ensure your safety.</p>
+</div>
+</div>
+</div>
+<div class="why-choose-btn wow fadeInUp" data-wow-delay="0.6s"><a class="btn-default" href="/contact/">contact now</a></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="cta-box bg-section parallaxie" id="contact">
+<div class="container">
+<div class="row align-items-center">
+<div class="col-lg-6 offset-lg-3">
+<div class="cta-box-content">
+<div class="section-title dark-section">
+<p class="rudra-section-kicker wow fadeInUp">Contact us</p>
+<h2 class="wow fadeInUp" data-cursor="-opaque" data-wow-delay="0.2s">Your safety partner is just a <span>call away</span></h2>
+<p class="wow fadeInUp" data-wow-delay="0.4s">Need expert advice or want to discuss your earthing protection options? Contact us by phone or email.</p>
+</div>
+<div class="cta-box-body wow fadeInUp" data-wow-delay="0.6s">
+<div class="cta-box-btn"><a class="btn-default" href="/contact/">contact us</a></div><span>or</span>
+<div class="contact-now-box">
+<div class="icon-box"><img alt="" decoding="async" src="/images/icon-14.svg"/></div>
+<div class="contact-now-box-content">
+<p>Call Us any time</p>
+<h3><a href="tel:+917355667609">+91 7355667609</a></h3>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<section id="rudra-cert-marquee" aria-labelledby="rudra-cert-heading">
+
+    <h2 id="rudra-cert-heading">Quality &amp; Certifications</h2>
+    
+
+    <div class="cert-track" id="rudra-cert-track">
+
+        <div class="cert-group">
+            <img src="/images/CE_Logo.webp" alt="CE" loading="lazy">
+            <img src="/images/NABL_Logo.webp" alt="NABL" loading="lazy">
+            <img src="/images/ROHS_Logo.svg" alt="RoHS" loading="lazy">
+            <img src="/images/CPRI_Logo.webp" alt="CPRI" loading="lazy">
+        </div>
+
+        <div class="cert-group" aria-hidden="true">
+            <img src="/images/CE_Logo.webp" alt="" loading="lazy">
+            <img src="/images/NABL_Logo.webp" alt="" loading="lazy">
+            <img src="/images/ROHS_Logo.svg" alt="" loading="lazy">
+            <img src="/images/CPRI_Logo.webp" alt="" loading="lazy">
+        </div>
+
+    </div>
+
+</section>
+
+<section id="rudra-discover-more"
+         aria-labelledby="rudra-discover-title">
+
+    <style>
+
+        #rudra-discover-more {
+            padding: 70px 0;
+            background: #eef2f6;
+            font-family: 'Rubik', sans-serif;
+        }
+
+        #rudra-discover-more .rd-container {
+            width: min(1240px, calc(100% - 40px));
+            margin: auto;
+        }
+
+        #rudra-discover-more .rd-heading {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        #rudra-discover-more .rd-kicker {
+            color: #a43d0d;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+
+        #rudra-discover-more h2 {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: clamp(30px, 4vw, 46px);
+            color: #071a2b;
+            font-weight: 700;
+        }
+
+        #rudra-discover-more .rd-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 25px;
+        }
+
+        #rudra-discover-more .rd-card {
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+
+            min-height: 340px;
+            padding: 35px;
+            border-radius: 8px;
+            background: #071a2b;
+            color: #fff;
+        }
+
+        #rudra-discover-more .rd-card img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -2;
+            transition: transform .5s ease;
+        }
+
+        #rudra-discover-more .rd-card::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            z-index: -1;
+            background: linear-gradient(
+                0deg,
+                #071a2b 5%,
+                #071a2bd9 45%,
+                #071a2b35
+            );
+        }
+
+        #rudra-discover-more .rd-card:hover img {
+            transform: scale(1.05);
+        }
+
+        #rudra-discover-more .rd-card h3 {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: clamp(28px, 3vw, 36px);
+            line-height: 1.15;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 12px;
+        }
+
+        #rudra-discover-more .rd-card p {
+            font-size: 14px;
+            line-height: 1.8;
+            color: #e2e8f0;
+            margin-bottom: 22px;
+        }
+
+        #rudra-discover-more .rd-icon {
+            color: #ffad65;
+            font-size: 30px;
+            margin-bottom: 18px;
+        }
+
+        #rudra-discover-more .rd-btn {
+            align-self: flex-start;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            min-height: 46px;
+            padding: 12px 20px;
+            background: #a43d0d;
+            color: #fff;
+            border-radius: 5px;
+            font-size: 13px;
+            font-weight: 500;
+            text-decoration: none;
+        }
+
+        #rudra-discover-more .rd-btn:hover {
+            background: #7c2c08;
+        }
+
+        #rudra-discover-more .rd-btn:focus-visible {
+            outline: 3px solid #fff;
+            outline-offset: 4px;
+        }
+
+        @media (max-width: 767px) {
+
+            #rudra-discover-more {
+                padding: 45px 0;
+            }
+
+            #rudra-discover-more .rd-grid {
+                grid-template-columns: 1fr;
+                gap: 18px;
+            }
+
+            #rudra-discover-more .rd-card {
+                min-height: 300px;
+                padding: 24px;
+            }
+
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            #rudra-discover-more .rd-card img {
+                transition: none;
+            }
+
+            #rudra-discover-more .rd-card:hover img {
+                transform: none;
+            }
+
+        }
+
+    </style>
+
+    <div class="rd-container">
+
+        <div class="rd-heading">
+
+            <p class="rd-kicker">Explore More With Rudra</p>
+
+            <h2 id="rudra-discover-title">
+                Find the right information for your project.
+            </h2>
+
+        </div>
+
+        <div class="rd-grid">
+
+            <!-- INDUSTRIES CARD -->
+
+            <article class="rd-card">
+
+                <img src="/assets/industry-factory.webp"
+                     alt=""
+                     loading="lazy"
+                     decoding="async">
+
+                <i class="fa-solid fa-industry rd-icon"
+                   aria-hidden="true"></i>
+
+                <h3>Industries &amp; Applications</h3>
+
+                <p>
+                    Explore earthing and lightning protection
+                    product applications across 12 industry
+                    sectors, from residential buildings to
+                    industrial infrastructure.
+                </p>
+
+                <a class="rd-btn" href="/industries/">
+
+                    Explore Your Industry
+
+                    <i class="fa-solid fa-arrow-right"
+                       aria-hidden="true"></i>
+
+                </a>
+
+            </article>
+
+            <!-- RESOURCES CARD -->
+
+            <article class="rd-card">
+
+                <img src="/images/installation.webp"
+                     alt=""
+                     loading="lazy"
+                     decoding="async">
+
+                <i class="fa-solid fa-book-open rd-icon"
+                   aria-hidden="true"></i>
+
+                <h3>Technical Resource Centre</h3>
+
+                <p>
+                    Access product specifications, catalogue
+                    downloads, educational guides and technical
+                    documentation request options.
+                </p>
+
+                <a class="rd-btn" href="/resources/">
+
+                    Explore Technical Resources
+
+                    <i class="fa-solid fa-arrow-right"
+                       aria-hidden="true"></i>
+
+                </a>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+<div id="rudra-footer-mount">
+<footer class="rudra-footer" id="rudra-footer">
+<div aria-hidden="true" class="rudra-footer__glow"></div>
+<div class="rudra-footer__container">
+<div class="rudra-footer__grid">
+<!-- Brand -->
+<section class="rudra-footer__brand">
+<a aria-label="Rudra Earthing System home" class="rudra-footer__logo" href="/">
+<img alt="Rudra Earthing System" loading="lazy" src="/assets/logo-for-dark-bg.webp" width="450" height="128" />
+</a>
+<p>
+          Rudra Earthing System delivers dependable earthing, grounding and
+          lightning protection solutions for industrial, commercial, solar
+          and electrical infrastructure.
+        </p>
+<div aria-label="Social media links" class="rudra-footer__social">
+<a href="https://wa.me/917355667609"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Chat with Rudra on WhatsApp (opens in a new tab)"
+   title="WhatsApp">
+
+    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+
+</a>
+<a aria-label="Instagram" href="https://www.instagram.com/rudra_earthing_system/" title="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+<a aria-label="Facebook" href="https://www.facebook.com/share/1cXKNMwEED/" title="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+</div>
+</section>
+<!-- Quick links -->
+<nav aria-label="Quick links" class="rudra-footer__links">
+
+    <h2 class="rudra-footer-heading">Quick Links</h2>
+
+    <a href="/" aria-current="page">Home</a>
+
+    <a href="/about/">About Rudra</a>
+
+    <a href="/products/">All Products</a>
+
+    <a href="/solutions/">Solutions</a>
+
+<a href="/industries/">Industries &amp; Applications</a>
+
+<a href="/resources/">Technical Resources</a>
+
+
+    <a href="/blog/">Blogs &amp; Insights</a>
+
+
+    <a href="/downloads/rudra-catalogue.pdf"
+       target="_blank"
+       rel="noopener noreferrer" aria-label="Product Catalogue (PDF, opens in a new tab)">
+        Product Catalogue
+    </a>
+
+    <a href="/contact/">Contact Us</a>
+
+    <a href="/request-quote/">Request a Quote</a>
+
+</nav>
+
+<!-- Product links -->
+<nav aria-label="Products" class="rudra-footer__links">
+
+    <h2 class="rudra-footer-heading">Products</h2>
+
+    <a href="/products/gi-earthing-electrode/">
+        GI Earthing Electrode
+    </a>
+
+    <a href="/products/copper-bonded-earthing-rod/">
+        Copper Bonded Earthing Rod
+    </a>
+
+    <a href="/products/ese-lightning-arrester/">
+        ESE Lightning Arrester
+    </a>
+
+    <a href="/products/xtra-advance-ese-lightning-arrester/">
+        XTRA Advance ESE Lightning Arrester
+    </a>
+
+    <a href="/products/solar-earthing-kit/">
+        Solar Earthing Kit
+    </a>
+
+    <a href="/products/earthing-lightning-accessories/">
+        Earthing &amp; Lightning Accessories
+    </a>
+
+    <a href="/products/">
+        View All Products →
+    </a>
+
+</nav>
+<!-- Contact -->
+<section class="rudra-footer__contact">
+<h2 class="rudra-footer-heading">Contact Us</h2>
+<a class="rudra-footer__contact-item" href="mailto:Rudraearthingsystem@gmail.com">
+<span class="rudra-footer__icon"><i class="fa-regular fa-envelope" aria-hidden="true"></i></span>
+<span>
+<small>Email</small>
+            Rudraearthingsystem@gmail.com
+          </span>
+</a>
+<a class="rudra-footer__contact-item" href="tel:+917355667609">
+<span class="rudra-footer__icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></span>
+<span>
+<small>Call Us</small>
+            +91 7355667609
+          </span>
+</a>
+<a class="rudra-footer__contact-item" href="tel:+918286825295">
+<span class="rudra-footer__icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></span>
+<span>
+<small>Call Us</small>
+            +91 82868 25295
+          </span>
+</a>
+</section>
+</div>
+<div class="rudra-footer__bottom">
+<p>© <span data-rudra-year="">2026</span> Rudra Earthing System. All Rights Reserved.</p>
+<div class="rudra-footer__legal">
+<a href="/privacy/">Privacy Policy</a>
+
+
+</div>
+</div>
+</div>
+</footer>
+
+</div>
+
+<!-- RUDRA FLOATING WHATSAPP BUTTON -->
+
+<link rel="stylesheet" href="/assets/whatsapp.css">
+
+<a id="rudra-whatsapp-float"
+   href="https://wa.me/917355667609?text=Hello%20Rudra%20Earthing%20Systems%2C%20I%20would%20like%20to%20enquire%20about%20your%20products."
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Chat with Rudra Earthing System on WhatsApp (opens in a new tab)"
+   title="Chat with our team on WhatsApp">
+
+    <span class="rw-icon" aria-hidden="true">
+        <i class="fa-brands fa-whatsapp"></i>
+    </span>
+
+    <span class="rw-text">
+        <small>Need assistance?</small>
+        <strong>Chat on WhatsApp</strong>
+    </span>
+
+</a>
+
+<!-- END FLOATING WHATSAPP BUTTON -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script defer src="/assets/reference/header.js"></script><script defer src="/assets/reference/footer.js"></script><script defer src="/assets/reference/motion.js"></script>
+
+<script>
+/* =========================================
+   RUDRA - CLICKABLE PRODUCT CARDS
+========================================= */
+
+document.querySelectorAll(
+    '#rudra-product-grid .rudra-product-card'
+).forEach(function (card) {
+
+    const productLink = card.querySelector(
+        '.rudra-product-info a[href]'
+    );
+
+    if (!productLink) return;
+
+    card.addEventListener('click', function (event) {
+
+        // Preserve original link behaviour
+        if (event.target.closest('a, button')) return;
+
+        // Prevent navigation during text selection
+        if (window.getSelection().toString().trim()) return;
+
+        // Support opening in a new tab
+        if (event.ctrlKey || event.metaKey) {
+            window.open(
+                productLink.href,
+                '_blank',
+                'noopener,noreferrer'
+            );
+            return;
+        }
+
+        if (window.RudraLoader) {
+
+    window.RudraLoader.navigate(productLink.href);
+
+} else {
+
+    window.location.href = productLink.href;
+
+}
+
+    });
+
+});
+</script>
+
+<script id="rudra-home-accessibility-script">
+(function () {
+    const skip = document.querySelector('.rudra-skip-link');
+    const main = document.getElementById('main-content');
+    skip?.addEventListener('focus', () => {
+    document.documentElement.classList.add('rudra-keyboard-start');
+});
+
+skip?.addEventListener('click', () => {
+    main?.focus({ preventScroll: true });
+});
+    const marquee = document.getElementById('rudra-cert-marquee');
+    const pause = document.getElementById('rudra-cert-pause');
+    if (marquee && pause) {
+        marquee.classList.add('rudra-cert-enhanced');
+        pause.hidden = false;
+        pause.addEventListener('click', () => {
+            const paused = marquee.classList.toggle('is-paused');
+            pause.textContent = paused ? 'Resume logo scroll' : 'Pause logo scroll';
+        });
+    }
+})();
+</script>
+</body>
+</html>
